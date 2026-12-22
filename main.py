@@ -6,10 +6,10 @@ from pathlib import Path
 
 
 def main():
-    bot = Path(os.environ.get("MAKEFUN_BOT_DIR", "/bot"))
+    source = Path(os.environ.get("MAKEFUN_BOT_DIR", "/bot"))
     out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(bot / "PREDICTED.json", out / "PREDICTED.json")
+    shutil.copyfile(source / "PREDICTED.json", out / "PREDICTED.json")
 
 
 if __name__ == "__main__":
